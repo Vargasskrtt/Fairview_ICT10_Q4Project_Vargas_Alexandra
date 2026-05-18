@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Home - 10 Emerald</title>
+  <!-- Quicksand font -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background-image: url('https://i.pinimg.com/1200x/60/39/c3/6039c307f5f222921e9609b33730744e.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    /* Navbar */
+    .navbar {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      background-color: #ffffff;
+      padding: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      font-family: 'Quicksand', sans-serif;
+    }
+    .navbar a {
+      color: #FDBAD0; /* pastel pink */
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      color: #FEE6EE; /* lighter pastel hover */
+    }
+    /* Welcome text */
+    .welcome {
+      font-size: 90px;
+      font-weight: 700;
+      display: flex;
+      gap: 10px;
+    }
+    .welcome span {
+      transition: color 0.3s, transform 0.3s;
+      cursor: pointer;
+    }
+    /* Different pastel shades for each letter */
+    .welcome span:nth-child(1) { color: #FDBAD0; } /* pastel pink */
+    .welcome span:nth-child(2) { color: #FEE6EE; } /* light pink */
+    .welcome span:nth-child(3) { color: #A0D8F1; } /* pastel blue */
+    .welcome span:nth-child(4) { color: #B5EAD7; } /* pastel green */
+    .welcome span:nth-child(5) { color: #FFDAC1; } /* pastel peach */
+    .welcome span:nth-child(6) { color: #C7CEEA; } /* pastel purple */
+    .welcome span:nth-child(7) { color: #F6A6B2; } /* pastel rose */
+    .welcome span:nth-child(8) { color: #FFE6CC; } /* pastel cream */
+    /* Hover effect */
+    .welcome span:hover {
+      color: #ffffff;
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="Seatwork.html">Grade 10 Classmates System</a>
+    <a href="Photos.html">Photos</a>
+    <a href="SkillsTest.html">Weekly Attendance Tracker</a>
+  </div>
+
+  <!-- Welcome text -->
+  <div class="welcome">
+    <span>W</span>
+    <span>e</span>
+    <span>l</span>
+    <span>c</span>
+    <span>o</span>
+    <span>m</span>
+    <span>e</span>
+    <span>!</span>
+  </div>
+</body>
+</html>

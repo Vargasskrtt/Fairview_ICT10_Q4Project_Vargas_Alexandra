@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grade 10 Classmates System</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0; /* navbar touches top */
+            font-family: 'Quicksand', sans-serif;
+            background-image: url('https://i.pinimg.com/736x/26/1e/ac/261eace0a0ed8f312d5a168a433dbcd6.jpg');
+            background-size: cover;
+            background-position: center;
+            color: #2c3e50;
+        }
+        /* Navbar */
+        .navbar {
+            background-color: #ffffff;
+            padding: 12px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            font-family: 'Quicksand', sans-serif;
+        }
+        .navbar a {
+            color: #FDBAD0; /* pastel pink */
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .navbar a:hover {
+            color: #FEE6EE; /* lighter pastel hover */
+        }
+        h1 {
+            font-family: 'Pacifico', cursive; /* cursive font */
+            color: #ff4c4c; /* apple red */
+            text-shadow: 2px 2px 4px #000;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .form-section, .list-section {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px auto;
+            width: 320px;
+        }
+        select, input[type="text"] {
+            display: block;
+            margin: 10px auto;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+            width: 250px;
+        }
+        button {
+            display: block;
+            width: 200px;
+            padding: 10px 15px;
+            margin: 10px auto;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.2s;
+            font-family: 'Quicksand', sans-serif;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+        button.add {
+            background-color: #ff6f61;
+            color: white;
+        }
+        button.show {
+            background-color: #6fcf97;
+            color: white;
+        }
+        li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="Seatwork.html">Grade 10 Classmates System</a>
+        <a href="Photos.html">Photos</a>
+        <a href="SkillsTest.html">Weekly Attendance Tracker</a>
+    </div>
+
+    <h1>Grade 10 Classmates System</h1>
+
+    <div class="form-section">
+        <input type="text" id="name" placeholder="Enter name">
+
+        <select id="section">
+            <option value="">Select Section</option>
+            <option value="Emerald">Emerald</option>
+            <option value="Ruby">Ruby</option>
+            <option value="Sapphire">Sapphire</option>
+            <option value="Topaz">Topaz</option>
+        </select>
+
+        <select id="subject">
+            <option value="">Select Favorite Subject</option>
+            <option value="Filipino">Filipino</option>
+            <option value="English">English</option>
+            <option value="Math">Math</option>
+            <option value="Values Education">Values Education</option>
+            <option value="Physical Education">Physical Education</option>
+            <option value="Social Studies">Social Studies</option>
+            <option value="T.L.E">T.L.E</option>
+            <option value="ICT">ICT</option>
+            <option value="CAT">CAT</option>
+        </select>
+
+        <!-- Buttons directly under inputs -->
+        <button class="add" onclick="addClassmate()">Add Classmate</button>
+        <button class="show" onclick="showList()">Show Classmates</button>
+    </div>
+
+    <div class="list-section">
+        <h2>Classmate List</h2>
+        <ul id="classmateList"></ul>
+    </div>
+
+    <script>
+        let classmates = [
+            "Hi! I am Kristine from Emerald. My favorite subject is Math.",
+            "Hi! I am Jean from Ruby. My favorite subject is Science.",
+            "Hi! I am Hariette from Sapphire. My favorite subject is English.",
+            "Hi! I am Jubilee from Topaz. My favorite subject is Math.",
+            "Hi! I am Vivian from Emerald. My favorite subject is History."
+        ];
+
+        function addClassmate() {
+            const name = document.getElementById("name").value;
+            const section = document.getElementById("section").value;
+            const subject = document.getElementById("subject").value;
+
+            if (name && section && subject) {
+                classmates.push(`Hi! I am ${name} from ${section}. My favorite subject is ${subject}.`);
+                alert("Classmate added!");
+                document.getElementById("name").value = "";
+                document.getElementById("section").value = "";
+                document.getElementById("subject").value = "";
+            } else {
+                alert("Please fill in all fields.");
+            }
+        }
+
+        function showList() {
+            const list = document.getElementById("classmateList");
+            list.innerHTML = "";
+            classmates.forEach(intro => {
+                const li = document.createElement("li");
+                li.textContent = intro;
+                list.appendChild(li);
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT Project - Photo Gallery</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background-image: url("https://i.pinimg.com/1200x/1b/87/2e/1b872e747c20575bf7bd2d090882e0f1.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: 'Quicksand', sans-serif;
+      text-align: center;
+    }
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #ffffff;
+      padding: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      z-index: 1000;
+    }
+    .navbar a {
+      color: #FDBAD0;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      color: #FEE6EE;
+    }
+    h1 {
+      font-size: 40px;
+      color: #FDBAD0;
+      margin: 100px 0 20px;
+    }
+
+    /* Gallery layout */
+    .cont1, .cont2 {
+      justify-content: center;
+      column-gap: 50px;
+      display: flex;
+      margin-bottom: 40px;
+      flex-wrap: wrap; /* allows wrapping on smaller screens */
+    }
+    .grp1, .grp2, .grp3, .grp4, .grp5 {
+      background-color: rgba(255, 230, 238, 0.9);
+      padding: 20px;
+      border-radius: 15px;
+      margin: 10px;
+      transition: all 0.3s ease;
+      animation: fadeIn 0.8s ease forwards;
+    }
+    .grp1:hover, .grp2:hover, .grp3:hover, .grp4:hover, .grp5:hover {
+      transform: scale(1.05);
+      background-color: #ffeef5;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    }
+    .grp1 img, .grp2 img, .grp3 img, .grp4 img, .grp5 img {
+      border-radius: 10px;
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      transition: filter 0.3s ease;
+    }
+    .grp1 img:hover, .grp2 img:hover, .grp3 img:hover, .grp4 img:hover, .grp5 img:hover {
+      filter: brightness(1.1);
+    }
+    #p1 {
+      font-size: 18px;
+      color: #8b004f;
+      margin-top: 10px;
+      transition: color 0.3s ease;
+    }
+    .grp1:hover #p1, .grp2:hover #p1, .grp3:hover #p1, .grp4:hover #p1, .grp5:hover #p1 {
+      color: #4a0040;
+    }
+
+    /* Fade-in animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="Seatwork.html">Grade 10 Classmates System</a>
+    <a href="SkillsTest.html">Attendance Tracker</a>
+    <a href="Photos.html">Photos</a>
+  </div>
+
+  <!-- Page Title -->
+  <h1>Class Photo Gallery</h1>
+<div class="cont1">
+    <div class="grp1">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/690035707_2813257569029804_1407173678791421113_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=dAHW12awMuwQ7kNvwFqxXKm&_nc_oc=Adp7iMFva6iDjk6P2lUyBWkFGCUz2TnY6RzRvDfYcTxbJaNBHIcBG6rXBKRf-9UjC4vFR9J9CUDgWd0_COhjDWWV&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QG2T0L1XIjatl7q0yBSN7F-3SZx3oaKcylLnowEy0aNlg&oe=6A226D83" width="200" height="150" alt="">
+    <p id="p1">Jairo Agudo<br>JCO</p>
+    </div>
+    <div class="grp2">
+    <img src="https://i.pinimg.com/736x/1a/9d/a3/1a9da3cfd38b7e21d451b14030fc2449.jpg" width="200" height="150" alt="">
+    <p id="p1">Mikko Alaiza<br>JCO</p>
+    </div>
+    <div class="grp3">
+    <img src="https://scontent-sea5-1.xx.fbcdn.net/v/t1.15752-9/691053923_1417358276826981_9124301327969426287_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&ccb=1-7&_nc_sid=9f807c&_nc_ohc=1lmF7sPb9sMQ7kNvwH-SUsQ&_nc_oc=Adojca6bt3OwA9phGfX8rozUmn2iOaxvoieeV97wllrHaDiVyfirjoYuna8UYmNuBii6a86Mjuj4x-OqfqxigZaJ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&oh=03_Q7cD5QFuwEN23TBp5GOExRxC9TfZOtYjhpX3b7XFP67jz0i_OQ&oe=6A229298" width="200" height="150" alt="">
+    <p id="p1">Naser Al Hazmi<br>JCO</p>
+    </div>
+    <div class="grp4">
+    <img src="https://scontent-sea5-1.xx.fbcdn.net/v/t1.15752-9/688829837_3089542151388456_7136269495556726820_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&ccb=1-7&_nc_sid=9f807c&_nc_ohc=3EwB3hRpCAsQ7kNvwHIbEol&_nc_oc=AdqqBw2I4XiJl58XOCHyfrDg6lCGC-ddlBo9mPcMAY6qnjax625MQ7lgDo4nzCacF8GVF14n2KWpQGsEMqi5A091&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&oh=03_Q7cD5QGNq9Z_6HKEE67fXuVPSdayhWSTx8_LFcSCONQJRSRkXw&oe=6A236FF6" width="200" height="150" alt="">
+    <p id="p1">Matthew Banaag<br>JCO</p>
+    </div>
+    <div class="grp5">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/687307683_2052818281937344_7984504891090754748_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=XM1V2-JltQoQ7kNvwGtrFD0&_nc_oc=Adqi9WuxvHC3tYmEEf0tZsc5XMuAXpaIYlPaSw8xL7NmQcpLy4VmQJlFL0zXb0Uv0Ud47UuWJghfsIrAad75VCm7&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QF9kgKSYZrQ7dCJJaAhSoj9945IwKZrahXrYqe6BgQbww&oe=6A22A369" width="200" height="150" alt="">
+    <p id="p1">Miguel Buo<br>JCO</p>
+    </div>
+    </div>
+  <br>
+<div class="cont2">
+    <div class="grp1">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/685185404_1119611961232299_1240549649004790595_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=CkpjbNZe4-wQ7kNvwHMEY05&_nc_oc=AdrYrf8cupoMkgqM5LZ1yK4yyGzxNFhE0KOUmLv3keC_AvjFSf60-K6L68j4fcpQYqziWZ0nVR8OrBTHgJpb-5lF&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QGOZtKiD2BOI1GvT7fTsPHeMDqZNh35wBkyUgDOHEeRjA&oe=6A233A8D" width="200" height="150" alt="">
+    <p id="p1">Emille Barcelona<br>JCO</p>
+    </div>
+    <div class="grp2">
+    <img src="https://scontent-nrt6-1.cdninstagram.com/v/t1.15752-9/666027767_1600882668128594_4015459012521500938_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=KzoWNCJ2Fi0Q7kNvwHlXK58&_nc_oc=AdoJ3iCl699jfkx7g097nkcDQ2UjHlnUMuM3CCvGMGTUeI5fMtoKN5IQ7qu4H1Yy57w&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&_nc_ss=7baaf&oh=03_Q7cD5QEYA5HQ-fPrAPRRtZH5CN0NkRL2ow5Rrm-zvjD8Q0vx1Q&oe=6A235230" width="200" height="150" alt="">
+    <p id="p1">Cyrene Brion<br>Intrams</p>
+    </div>
+    <div class="grp3">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/588993000_1195584155822512_5856045255533459890_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=81njcOzFAFQQ7kNvwHSmvjB&_nc_oc=AdoENgiQO4gMf-PQleSJDLgZ7bhZY-3CseIdo8lCetEEq98E_T4lYClbzMnnK3DQUqjUgV12oRdg1jqq0v6rYCQQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QGveL0ZWjX5sYYzeLx20hMV7piBr_0vxqdnJ9tlIcgi5A&oe=6A236826" width="200" height="150" alt="">
+    <p id="p1">Shia Cruz<br>Class Officer</p>
+    </div>
+    <div class="grp4">
+    <img src="https://scontent-sea1-1.xx.fbcdn.net/v/t1.15752-9/684973701_2450888645340341_121427293975345500_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=100&ccb=1-7&_nc_sid=9f807c&_nc_ohc=OQfl2Y15QBwQ7kNvwFvK0ge&_nc_oc=AdouuqYLhtvu5AvYNB8tOFt4pbXWyOxKUg3R5WPpFeP8LfLSJYs6FVu3zcM63g2SPK4FhlvGir09cEgZq2us4p1N&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea1-1.xx&oh=03_Q7cD5QGMBL0yPVt4_hCmZFcgDlpvoFR1HIli4rZv2-YSQ4zqdg&oe=6A234F9F" width="200" height="150" alt="">
+    <p id="p1">Lian Castro<br>Christmas Party</p>
+    </div>
+    <div class="grp5">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/618237387_1665724964733588_1977041401032151823_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=urxV7LmUliYQ7kNvwFhG0Ku&_nc_oc=Ado9nEdB6cyrQapb1U0Vts6Sk0vRhFNkj6tjqSZckBzPJJQgLQaZTuwwAZ3o0oIVSxPmDgvK0HdRTgfA8BBvkgv7&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QHKrnQXadVMnYIKmz8-kPr4UG6gzsTlP18X3mAUCK6-EQ&oe=6A229E20" width="200" height="150" alt="">
+    <p id="p1">KC Del Prado<br>Vball Eliminations</p>
+    </div>
+    </div>
+<br>
+<div class="cont2">
+    <div class="grp1">
+    <img src="https://scontent-sea1-1.cdninstagram.com/v/t1.15752-9/681677262_1719884202339748_7946333824904619985_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=aqO5OrMjzSAQ7kNvwHuM9eV&_nc_oc=AdoULcGVxBWJwgDwBm8Lx2kpQAZzP4evvbLb9uLltD7k4SEJR2U5Go2HadbjEYGgpd4djbV7PQyF6wCm44OW7CDl&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea1-1.cdninstagram.com&oh=03_Q7cD5QHmBgH0eqqC4fqA081JJMGebR1VkHqkg1tITjqmK3T8Nw&oe=6A22758C" width="200" height="150" alt="">
+    <p id="p1">Gianna Entrada<br>JCO</p>
+    </div>
+    <div class="grp2">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/680447992_1489866102735373_2621494478129893493_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=zFKaXZsIgqYQ7kNvwGM5r6f&_nc_oc=AdpZiZQCxvkNdOJI1eyFMQPdp6QdMVhfQK_KE04NHAWnYvTFjW7KlWDgH_tRBIRZdrXAI6Hfe7drs4eMHj52Xx2X&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QFPLPnbGTZeZIsHG7Ugp3PpkwXnzDcFjwAAfRmwTy3Tpg&oe=6A229A26" width="200" height="150" alt="">
+    <p id="p1">Gavin Francisco<br>JCO</p>
+    </div>
+    <div class="grp3">
+    <img src="https://scontent-sea1-1.cdninstagram.com/v/t1.15752-9/684505756_2187260978479323_7082168022486589899_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=CA5cOq7kXssQ7kNvwGGyND_&_nc_oc=AdqGKkCRSq-qfH3Q2tuZoYE5qgVb-KA_miqs2nfmGVi5tlCXo-HgzaXYcVV85UeJWcltJSQq3wvVkhPvmIB4EYsb&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea1-1.cdninstagram.com&oh=03_Q7cD5QGxGxuzL72sQNy5-9cao5x4cS6w5iUjs6bal6T2sFdxjw&oe=6A23345E" width="200" height="150" alt="">
+    <p id="p1">Adrian Gavina<br>Sabayang Pagbigkas</p>
+    </div>
+    <div class="grp4">
+    <img src="https://scontent-sea1-1.cdninstagram.com/v/t1.15752-9/682594759_1294130199534122_6891536933663935894_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=ow37oTNEEaYQ7kNvwEMwr9h&_nc_oc=AdrtayiM2Dr4JwV_iCVEDF3UyO7_34gU6gOyiY4yPLhc1Mnw8FGnJ9KBryILV__OyLfUE2PDgPHbCayYWNb_9P5j&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea1-1.cdninstagram.com&oh=03_Q7cD5QHNgu_-tYc0jo_Ok_zY7Jhs3QspFAAbII7z_v-Y5NewOA&oe=6A2290AA" width="200" height="150" alt="">
+    <p id="p1">Xylee Goyenechea<br>JCO</p>
+    </div>
+    <div class="grp5">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/681550439_1480353263790054_3941033292338441856_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=efG3D5q9L1YQ7kNvwH__hU6&_nc_oc=AdrecAukXd1HDldLFLFcLwXI8lJofbIvELCkpNKoSHdgxbGAE26-g2BgS65f270PnJyt8TXoBlCFHCVnZ4I9PHVx&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QHKDZduColp4HkHepQWgtURTdV7-V174P2EL0OISTdwaA&oe=6A2270F9" width="200" height="150" alt="">
+    <p id="p1">Sofia Guevarra<br>Poetry Festival</p>
+    </div>
+    </div>
+  <br>
+<div class="cont2">
+    <div class="grp1">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/588993000_1195584155822512_5856045255533459890_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=81njcOzFAFQQ7kNvwHSmvjB&_nc_oc=AdoENgiQO4gMf-PQleSJDLgZ7bhZY-3CseIdo8lCetEEq98E_T4lYClbzMnnK3DQUqjUgV12oRdg1jqq0v6rYCQQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QGveL0ZWjX5sYYzeLx20hMV7piBr_0vxqdnJ9tlIcgi5A&oe=6A236826" width="200" height="150" alt="">
+    <p id="p1">Ioana Haberia<br>Class Officer</p>
+    </div>
+    <div class="grp2">
+    <img src="https://scontent-nrt1-2.xx.fbcdn.net/v/t1.15752-9/685005856_1675220906813498_2288874613412062142_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=102&ccb=1-7&_nc_sid=9f807c&_nc_ohc=-fgadhXRyNIQ7kNvwGtbvTi&_nc_oc=AdoAAibs4U_ujIoVCzYZJpyjrlOy1cpAyPKhGjD0h8KNbjd58i6beu-tU0hhOB6s8Ps&_nc_zt=23&_nc_ht=scontent-nrt1-2.xx&_nc_ss=7baaf&oh=03_Q7cD5QEicNe92edx5wbW_zxKIzTotIYeihirYxRGj_prGbd_Fw&oe=6A238F68" width="200" height="150" alt="">
+    <p id="p1">Alex Janayan<br>JCO</p>
+    </div>
+    <div class="grp3">
+    <img src="https://scontent-nrt1-2.cdninstagram.com/v/t1.15752-9/664602529_2005700033696478_4012289096217794133_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=PM1LcSpz7vgQ7kNvwEQmn2b&_nc_oc=Adqij8VobDYvhzftZsPV5Yw_hKI51C9LKKLz14S4VcM37CDnPZ4tQnhd4l5XB2dJfTU&_nc_zt=23&_nc_ht=scontent-nrt1-2.cdninstagram.com&_nc_ss=7baaf&oh=03_Q7cD5QFyOnKbdzyqAp1npjQpxtPLmfccVlqstxgzRSb8ksgA2g&oe=6A236A5F" width="200" height="150" alt="">
+    <p id="p1">Jabez Libutan<br>Intrams</p>
+    </div>
+    <div class="grp4">
+    <img src="https://scontent-sea1-1.cdninstagram.com/v/t1.15752-9/685103004_803228359305424_7009490690433813360_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=Y-srvPn5_pMQ7kNvwE5HgpX&_nc_oc=Adrf1HQTf6t7k-MnkK5WDpjqn6171Ov5wYu2M-IuF36qj_lBnf94RiStKvGN9cu0Bkjr-ntgC8G8MC44kpQhugGR&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea1-1.cdninstagram.com&oh=03_Q7cD5QHEvnHpqmVOSzoVW957CECfj8Pd3XCgi6kUdeL8FKXdYQ&oe=6A2290A6" width="200" height="150" alt="">
+    <p id="p1">Arabella Lubo<br>Sabayang Pagbigkas</p>
+    </div>
+    <div class="grp5">
+    <img src="https://scontent-sea1-1.xx.fbcdn.net/v/t1.15752-9/688035670_1243108637622093_4535450728473927669_n.png?_nc_cat=104&ccb=1-7&_nc_sid=9f807c&_nc_ohc=zC1betm1V00Q7kNvwE1bbV5&_nc_oc=AdroENvg1bxqvx_no8chRB2DEsTfMwDlOKQOfFiOusocarOOayJWAMnCRELXoXb4SBddzrn8d5TZU8MOUbHi8RK4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea1-1.xx&oh=03_Q7cD5QH45IBUKA79__JLWZnAIAy9suBO0uf1qDdpRz0P15IhFA&oe=6A235EEE" width="200" height="150" alt="">
+    <p id="p1">Luisa Manuel<br>Food Fair</p>
+    </div>
+    </div>
+<br>
+<div class="cont2">
+    <div class="grp1">
+    <img src="https://scontent-nrt6-1.cdninstagram.com/v/t1.15752-9/665636110_1630270081579153_9218471595534056641_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=Q8QH44XefF8Q7kNvwHnsF1j&_nc_oc=Adouv-oQtz_hLeozIORZ5KCA_dxV3fTyYArxjRfyY3FeRFaDlaaSfBFp-aNwVh31BME&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&_nc_ss=7baaf&oh=03_Q7cD5QEHXzHAPC8HDAVAGcroOPbUspVwKrtlARMz1ifiXIoMdQ&oe=6A23571E" width="200" height="150" alt="">
+    <p id="p1">Janine Mariposque<br>Intrams</p>
+    </div>
+    <div class="grp2">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/689165836_1690258152170532_316596303502203226_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=iyJ23YSGzoIQ7kNvwHFNWZx&_nc_oc=Adqm8GWa8YwGwsyJPF_KqQYt4_ZSDlsN_-BdMQejEJbwOHCnhAN0PoM2cQPOgZm3I3doL49OwV4xQWVKt7shrDce&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QHBBZxW4SZJUbJKcVuSn0igs04XWAGyaIbBbHchXuz74g&oe=6A229CDD" width="200" height="150" alt="">
+    <p id="p1">Rycob Pagtalunan<br>JCO</p>
+    </div>
+    <div class="grp3">
+    <img src="https://scontent-sea1-1.cdninstagram.com/v/t1.15752-9/687740284_1460981985083278_5852880080367259068_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=1pqtV7RuJt0Q7kNvwENy5Z-&_nc_oc=Ado3WnHq2haw3xoQmzq-BnhqGGs0RiX13LEqdBJhUc82dj7307zSRtfDpKQ5gocpZaC2HgzsjEV-sgzfdBoyrlz_&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea1-1.cdninstagram.com&oh=03_Q7cD5QH0JdeKtKeIUMI-ZbzMdSKM3YtD9TDGklFgmjue1kllsw&oe=6A228FA6" width="200" height="150" alt="">
+    <p id="p1">Lucas Reyes<br>AJ Kalinga</p>
+    </div>
+    <div class="grp4">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/685680452_774555645611064_4345036654705369527_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=imkqQw--bl8Q7kNvwEabh7o&_nc_oc=AdrDqlKPoJlcce-i7cDVlsBxJjnveU5XP687_T_5IcnJzNm5CjVA1o5ndp16bOQCrWISLnE0stA5kWq82c9UD7wb&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QEJz9Yo1mAuENEpIi6i94Ypp6sFLnvUNSeBWPHGfEqqFw&oe=6A2269E3" width="200" height="150" alt="">
+    <p id="p1">Fateh Singh<br>CAT Graduation<p>
+    </div>
+    <div class="grp5">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/692752521_1283100693405921_1477257288747991237_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=j8oc-PjQYPsQ7kNvwGctuVd&_nc_oc=AdoohelORTzo7tLGTNGnpVeh64E8jZSh8-6fs0FDr9-iDR6k1dsrWzXRh5MSVOXiuUIk08INqkb-YgRo8pD3AL-f&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QFnEqEBwWAz0sXZULPsKHqX0mO5MCU7Bl1FyFzEEOQXWg&oe=6A2375E1" width="200" height="150" alt="">
+    <p id="p1">Tyronne Subaan<br>JCO</p>
+    </div>
+    </div>
+<br>
+<div class="cont2">
+    <div class="grp1">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/682411086_1598690307902051_4739306301848039675_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=VoQEA0IdgGkQ7kNvwFr1_4_&_nc_oc=AdqvhkNU8OcNijGSPDsK2fUUkVT8rm_eqqBrX63ebUy2FvV4YZQWDyC9jG8oTO07TuuRZmXAmd76EJ5ioJiu6g0h&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QEHH_S5JLqYT9oMo7DAwVlvWn4oL3oS1qgWW-vekfWrsg&oe=6A227EF1" width="200" height="150" alt="">
+    <p id="p1">Audrey Tan<br>Balloon Powered Car</p>
+    </div>
+    <div class="grp2">
+    <img src="https://scontent-sea5-1.cdninstagram.com/v/t1.15752-9/688333313_941000498764112_1382672101013724456_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=mYvekPH7sqQQ7kNvwF4ApeW&_nc_oc=AdpaEcSn6BJ13JRc951JHKV8f8_OJPbuj25YPFytMB3L50WMZYy10BxXSuXaL5sQeI6mKOSWZvAECVtWpP6qIgEa&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&oh=03_Q7cD5QHqsaRfeqVVNyycxP_fSP10eRfeAvyOnqdWr52oOQcNhQ&oe=6A226D14" width="200" height="150" alt="">
+    <p id="p1">Alexandra Vargas<br>AJ Kalinga</p>
+    </div>
+    <div class="grp3">
+    <img src="https://scontent-nrt1-1.cdninstagram.com/v/t1.15752-9/668988319_1893316244677404_3569983093182953770_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&ccb=7-5&_nc_sid=fc17b8&efg=eyJxZV9ncm91cHMiOlsiaWdkX2Jlc3RfZWZmb3J0X2ltYWdlOnRlc3QiXX0%3D&_nc_ohc=bAFHYhb3uFgQ7kNvwHbrIxj&_nc_oc=AdrZomnoGtZKHf4wgAru42qf-sntg8EEKglOuKfpSOgtGIZxo2zaGXAbf4FNbLrbxrs&_nc_zt=23&_nc_ht=scontent-nrt1-1.cdninstagram.com&_nc_ss=7baaf&oh=03_Q7cD5QFIKwb04HdsP-sFKzotSNDU-JakQyPzU66mDZAtYOYTeA&oe=6A234C0C" width="200" height="150" alt="">
+    <p id="p1">James Zaldivar<br>Intrams</p>
+    </div>
+    </div>
+  <br>
+
+</body>
+</html>

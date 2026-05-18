@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <!-- PyScript release -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.3.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.3.1/core.js"></script>
+
+    <!-- Google Fonts: Quicksand -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600&display=swap" rel="stylesheet">
+
+    <title>Weekly Attendance Tracker</title>
+
+    <py-config>
+        packages = ['numpy', 'matplotlib']
+    </py-config>
+
+    <style>
+    body {
+      margin: 0; /* remove margin so navbar touches top */
+      background-image: url("https://i.pinimg.com/736x/6c/4b/b9/6c4bb93958723541eb526ebd448f1b05.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+
+      font-family: 'Quicksand', sans-serif;
+      text-align: center;
+      justify-content: center;
+    }
+    /* Navbar */
+    .navbar {
+      position: fixed; /* stick to top */
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #ffffff;
+      padding: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      font-family: 'Quicksand', sans-serif;
+      z-index: 1000;
+    }
+    .navbar a {
+      color: #FDBAD0;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      color: #FEE6EE;
+    }
+    .container {
+      display: inline-block;
+      padding: 20px;
+      text-align: center;
+      background-color: #FEE6EE;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      width: 300px;
+      margin-top: 80px; /* push content below fixed navbar */
+    }
+    h1 {
+      font-size: 32px;
+      color: #FDBAD0;
+      margin-bottom: 15px;
+    }
+    input, select {
+      margin: 8px;
+      padding: 8px;
+      width: 90%;
+      border-radius: 8px;
+      border: 2px solid #FDBAD0;
+      text-align: center;
+      font-size: 18px;
+      font-family: 'Quicksand', sans-serif;
+      background-color: #fff;
+    }
+    button {
+      margin-top: 12px;
+      padding: 10px 25px;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background-color: #FDBAD0;
+      color: white;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #c2185b;
+      transform: scale(1.05);
+    }
+    #result {
+      margin-top: 20px;
+      padding: 15px;
+      font-size: 20px;
+      color: #8b004f;
+      text-align: center;
+      border-radius: 12px;
+      background-color: rgba(255, 230, 238, 0.9);
+    }
+  </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="Seatwork.html">Grade 10 Classmates System</a>
+        <a href="Photos.html">Photos</a>
+        <a href="SkillsTest.html">Weekly Attendance Tracker</a>
+    </div>
+
+    <div class="container">
+        <h1>Weekly Attendance Tracker</h1>
+
+        <!-- Input Fields -->
+        <select id="day" name="day">
+          <option value="Monday">Monday</option>
+          <option value="Tuesday">Tuesday</option>
+          <option value="Wednesday">Wednesday</option>
+          <option value="Thursday">Thursday</option>
+          <option value="Friday">Friday</option>
+        </select><br>
+
+        <input type="text" id="absences" placeholder="Absences"/><br>
+        
+        <!-- Button -->
+        <button py-click="add_attendance">Submit</button>
+    </div>
+
+    <!-- Output -->
+    <div id="result"></div>
+    <div id="output"></div>
+
+    <py-script src="attendance.py"></py-script>
+</body>
+</html>
